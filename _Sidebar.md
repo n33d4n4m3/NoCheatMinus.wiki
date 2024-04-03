@@ -1,0 +1,7 @@
+* [Introduction](https://github.com/n33d4n4m3/NoCheatMinus/wiki#introduction)
+* [Architecture](https://github.com/n33d4n4m3/NoCheatMinus/wiki/Architecture)
+* [Checks](https://github.com/n33d4n4m3/NoCheatMinus/wiki/Checks)
+* [Configuration](https://github.com/n33d4n4m3/NoCheatMinus/wiki/Configuration)
+* [Contributing](https://github.com/n33d4n4m3/NoCheatMinus/wiki/Contributing)
+* [Troubleshooting and FAQs](https://github.com/n33d4n4m3/NoCheatMinus/wiki/Troubleshooting-and-FAQs)
+* [Support, Feedback and Future](https://github.com/n33d4n4m3/NoCheatMinus/wiki/Support,-Feedback-and-Future)
