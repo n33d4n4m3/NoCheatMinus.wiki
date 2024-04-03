@@ -21,15 +21,19 @@ NoCheatMinus aims to provide a seamless and straightforward experience for serve
 **Q1**: Can NoCheatMinus be used alongside other anti-cheat solutions?
 
 **A**: Yes, NoCheatMinus is designed to be compatible with other anti-cheat measures. However, ensure to configure both systems to minimize overlap and potential conflicts.
+
 **Q2**: How can I contribute to NoCheatMinus if I'm not a developer?
 
 **A**: Contributions are not limited to code. You can assist by providing feedback, reporting bugs, improving documentation, and supporting other community members.
+
 **Q3**: How does NoCheatMinus handle updates to Minecraft?
 
 **A**: NoCheatMinus is regularly updated to ensure compatibility with the latest versions of Minecraft. Keep an eye on the official repository or community channels for announcements regarding updates.
+
 **Q4**: Is it possible to customize NoCheatMinus for a specific server type, like PvP or Creative?
 
 **A**: Absolutely. NoCheatMinus's flexible configuration system allows it to be tailored to various server types and play styles. Utilize the extensive configuration options to adjust checks and behaviors to fit your server's needs.
+
 **Q5**: What should I do if I find a new type of cheat NoCheatMinus doesn't cover?
 
 **A**: Report it to the NoCheatMinus community or directly to the developers. If possible, provide detailed information about the cheat, including how it operates and any suggestions for detection methods. Community contributions are crucial for evolving NoCheatMinus's cheat detection capabilities.
